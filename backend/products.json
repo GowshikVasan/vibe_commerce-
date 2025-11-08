@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Red T-Shirt",
+    "price": 499,
+    "image": "/images/red-tshirt.png"
+  },
+  {
+    "name": "Blue Jeans",
+    "price": 1499,
+    "image": "/images/blue-jeans.png"
+  },
+  {
+    "name": "Sneakers",
+    "price": 1999,
+    "image": "/images/sneakers.png"
+  },
+  {
+    "name": "Baseball Cap",
+    "price": 299,
+    "image": "/images/cap.png"
+  },
+  {
+    "name": "Hoodie",
+    "price": 1299,
+    "image": "/images/hoodie.png"
+  },
+  {
+    "name": "Socks (Pack of 3)",
+    "price": 199,
+    "image": "/images/socks.png"
+  }
+]
